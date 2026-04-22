@@ -1,0 +1,8 @@
+date,change_type,description,markets_affected
+2021-06-17,UI update,Checkout flow redesign — mobile payment step reordered,Global
+2021-10-30,Search ranking update,Superhost weighting increased in search results,Global
+2022-05-28,UI update,New listing photo carousel introduced,Global
+2022-10-05,Search ranking update,Price display updated to show total trip cost,Global
+2023-05-03,Pricing algorithm update,Dynamic pricing model v2 — global rollout,Global
+2023-10-10,UI update,Instant book filter added to search defaults,Global
+2024-04-02,Pricing algorithm update,Dynamic pricing weights adjusted — London market competitiveness weighting reduced,London
